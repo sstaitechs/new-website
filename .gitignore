@@ -1,0 +1,15 @@
+# Environment files
+.env
+.env.*
+*.env
+.env.local
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+
+# Node modules
+node_modules/
